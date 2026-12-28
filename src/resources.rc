@@ -1,0 +1,17 @@
+#include "resources.h"
+
+IDR_CNN_WEIGHTS RCDATA "..\\assets\\piece_cnn_weights.bin"
+
+IDR_PIECE_WP RCDATA "..\\assets\\pieces\\caliente\\wP.png"
+IDR_PIECE_WN RCDATA "..\\assets\\pieces\\caliente\\wN.png"
+IDR_PIECE_WB RCDATA "..\\assets\\pieces\\caliente\\wB.png"
+IDR_PIECE_WR RCDATA "..\\assets\\pieces\\caliente\\wR.png"
+IDR_PIECE_WQ RCDATA "..\\assets\\pieces\\caliente\\wQ.png"
+IDR_PIECE_WK RCDATA "..\\assets\\pieces\\caliente\\wK.png"
+
+IDR_PIECE_BP RCDATA "..\\assets\\pieces\\caliente\\bP.png"
+IDR_PIECE_BN RCDATA "..\\assets\\pieces\\caliente\\bN.png"
+IDR_PIECE_BB RCDATA "..\\assets\\pieces\\caliente\\bB.png"
+IDR_PIECE_BR RCDATA "..\\assets\\pieces\\caliente\\bR.png"
+IDR_PIECE_BQ RCDATA "..\\assets\\pieces\\caliente\\bQ.png"
+IDR_PIECE_BK RCDATA "..\\assets\\pieces\\caliente\\bK.png"

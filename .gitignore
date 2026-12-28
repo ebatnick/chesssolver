@@ -1,0 +1,27 @@
+# Build outputs
+build/
+*.exe
+*.o
+*.obj
+*.bin.bak
+
+# Downloaded Stockfish engine
+stockfish/
+
+# External dependency (cloned by build.bat or user)
+third_party/imgui/
+
+# ML scratch / large downloaded datasets
+ml/assets/
+ml/test_boards/
+ml/style_preview.png
+ml/*.pt
+ml/__pycache__/
+__pycache__/
+*.pyc
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.vs/
