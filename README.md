@@ -1,5 +1,7 @@
 # Chess Solver
 
+https://github.com/user-attachments/assets/24fcc706-83ce-4bad-ac67-1d18c18ad1db
+
 A lightweight, 100% local Windows **C++** desktop app for recognizing **any 2D chessboard screenshot** (any board colors, any standard 2D piece style) and analyzing positions with **Stockfish** — packaged as a single ~5 MB `.exe` with **no Python, Java, OpenCV, or external DLLs required**.
 
 [![Buy me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20Coffee-DonationAlerts-ffffff?style=for-the-badge)](https://www.donationalerts.com/r/batnick)
